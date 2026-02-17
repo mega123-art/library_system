@@ -1,0 +1,5 @@
+Library Module Design:
+- Book Management
+- Member Management
+- Issue/Return Tracking
+
