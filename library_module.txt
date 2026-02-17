@@ -12,3 +12,8 @@ Error Handling:
 - Validate book availability
 - Handle invalid member IDs
 
+Search Optimization:
+- Indexed search by title and author
+- Binary search implementation
+- Cache frequently searched books
+
