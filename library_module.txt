@@ -12,8 +12,15 @@ Error Handling:
 - Validate book availability
 - Handle invalid member IDs
 
+
 Search Optimization:
 - Indexed search by title and author
 - Binary search implementation
 - Cache frequently searched books
+
+Fine Calculation Logic:
+- ₹5 per day after due date
+- Max fine ₹500
+- Auto fine calculation during return
+
 
