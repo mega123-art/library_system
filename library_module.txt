@@ -3,3 +3,12 @@ Library Module Design:
 - Member Management
 - Issue/Return Tracking
 
+Database Schema:
+- Books(book_id, title, author, status)
+- Members(member_id, name, contact)
+- Transactions(transaction_id, book_id, member_id, issue_date, return_date)
+
+Error Handling:
+- Validate book availability
+- Handle invalid member IDs
+
